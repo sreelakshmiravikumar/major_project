@@ -1,0 +1,141 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Admin Dashboard | InterviewMate AI</title>
+  <link rel="stylesheet" href="css/admin.css">
+  <link href="https://fonts.googleapis.com/css2?family=Poppins:wght@400;500;600;700&display=swap" rel="stylesheet">
+</head>
+<body>
+
+  <div class="dashboard">
+    <aside class="sidebar">
+      <div class="brand">
+        <h2>InterviewMate AI</h2>
+        <p>Admin Panel</p>
+      </div>
+
+      <nav class="menu">
+        <a href="#" class="active">Dashboard</a>
+        <a href="#">Manage Users</a>
+        <a href="#">Manage Questions</a>
+        <a href="#">Interview Results</a>
+        <a href="#">Reports</a>
+        <a href="#">Settings</a>
+      </nav>
+
+      <a href="home.html" class="back-home">← Back to Home</a>
+    </aside>
+
+    <main class="main-content">
+      <header class="topbar">
+        <div>
+          <h1>Admin Dashboard</h1>
+          <p>Welcome back, Admin</p>
+        </div>
+        <div class="admin-badge">Administrator</div>
+      </header>
+
+      <section class="stats-grid">
+        <div class="stat-card">
+          <h3>Total Users</h3>
+          <p>128</p>
+        </div>
+
+        <div class="stat-card">
+          <h3>Total Interviews</h3>
+          <p>342</p>
+        </div>
+
+        <div class="stat-card">
+          <h3>Questions in Bank</h3>
+          <p>95</p>
+        </div>
+
+        <div class="stat-card">
+          <h3>Average Score</h3>
+          <p>74%</p>
+        </div>
+      </section>
+
+      <section class="content-grid">
+        <div class="panel large-panel">
+          <div class="panel-header">
+            <h2>Recent Users</h2>
+            <button>View All</button>
+          </div>
+
+          <table>
+            <thead>
+              <tr>
+                <th>Name</th>
+                <th>Email</th>
+                <th>Category</th>
+                <th>Status</th>
+              </tr>
+            </thead>
+            <tbody>
+              <tr>
+                <td>Anjali</td>
+                <td>anjali@gmail.com</td>
+                <td>Python</td>
+                <td><span class="status active">Active</span></td>
+              </tr>
+              <tr>
+                <td>Rahul</td>
+                <td>rahul@gmail.com</td>
+                <td>C Programming</td>
+                <td><span class="status active">Active</span></td>
+              </tr>
+              <tr>
+                <td>Meera</td>
+                <td>meera@gmail.com</td>
+                <td>Basic HR</td>
+                <td><span class="status pending">Pending</span></td>
+              </tr>
+              <tr>
+                <td>Arun</td>
+                <td>arun@gmail.com</td>
+                <td>Java</td>
+                <td><span class="status active">Active</span></td>
+              </tr>
+            </tbody>
+          </table>
+        </div>
+
+        <div class="panel side-panel">
+          <h2>Quick Actions</h2>
+          <div class="action-list">
+            <button>Add Question</button>
+            <button>Upload PDF</button>
+            <button>View Reports</button>
+            <button>Manage Categories</button>
+          </div>
+        </div>
+      </section>
+
+      <section class="content-grid bottom-grid">
+        <div class="panel">
+          <h2>System Overview</h2>
+          <p>
+            This admin dashboard helps manage users, interview questions,
+            question bank categories, uploaded resources, and overall interview analytics.
+          </p>
+        </div>
+
+        <div class="panel">
+          <h2>Recent Activity</h2>
+          <ul class="activity-list">
+            <li>New Python questions added to question bank</li>
+            <li>5 new users registered today</li>
+            <li>Average score improved by 8%</li>
+            <li>2 new interview guides uploaded</li>
+          </ul>
+        </div>
+      </section>
+    </main>
+  </div>
+
+</body>
+</html>

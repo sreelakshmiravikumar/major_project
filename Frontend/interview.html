@@ -1,0 +1,89 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <title>AI Real-Time Interview | InterviewMate AI</title>
+  <link rel="stylesheet" href="css/interview.css">
+  <link href="https://fonts.googleapis.com/css2?family=Poppins:wght@400;500;600;700&display=swap" rel="stylesheet">
+</head>
+
+<body>
+
+  <header class="topbar">
+    <div class="brand-block">
+      <h2>InterviewMate AI</h2>
+      <p>Real-Time Interview Practice Platform</p>
+    </div>
+   
+      <nav>
+      <a href="home.html">Home</a>
+      </nav>
+  </header>
+
+  <main class="page-shell">
+
+    <!-- CATEGORY SELECT -->
+    <section class="selector-section">
+      <div class="selector-card">
+        <label for="categorySelect">Select Topic / Position</label>
+        <select id="categorySelect">
+          <option value="Basic">Basic Questions</option>
+          <option value="Python">Python</option>
+          <option value="C">C</option>
+          
+        </select>
+      </div>
+    </section>
+
+    <section class="interview-container">
+
+      <!-- CAMERA -->
+      <div class="video-section card">
+        <div class="section-head">
+          <h3>Candidate Camera</h3>
+          <span class="badge live">Live</span>
+        </div>
+
+        <div class="video-frame">
+          <video id="video" autoplay muted></video>
+        </div>
+
+        <p class="camera-label">Live Camera</p>
+      </div>
+
+      <!-- INTERVIEW PANEL -->
+      <div class="panel-section card">
+        <div class="section-head">
+          <h3 class="panel-title">AI Interview Panel</h3>
+          <span class="badge ai">AI Active</span>
+        </div>
+
+        <div class="question-box">
+          <p class="question-label">Current Question</p>
+          <h2 id="question">Click Start to Begin</h2>
+        </div>
+
+        <div class="controls">
+          <button onclick="startInterview()">Start Interview</button>
+          <button onclick="startListening()">Start Answer</button>
+          <button onclick="stopAnswer()">Stop Answer</button>
+          <button onclick="nextQuestion()">Next Question</button>
+          <button onclick="finishInterview()" id="finishBtn">Finish Interview</button>
+        </div>
+
+        <div class="status-box">
+          <p class="status-label">Interview Status</p>
+          <p id="status">Waiting to begin interview.</p>
+        </div>
+      </div>
+
+    </section>
+  </main>
+
+  <footer class="footer">
+    © 2026 InterviewMate AI | Real-Time AI Evaluation
+  </footer>
+
+  <script src="js/interview.js"></script>
+</body>
+</html>

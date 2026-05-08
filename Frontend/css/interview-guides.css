@@ -1,0 +1,109 @@
+/* =============================
+   PAGE BACKGROUND
+============================= */
+body {
+  background: #f4f6fb;   /* light gray */
+  font-family: 'Poppins', sans-serif;
+  margin: 0;
+  padding: 0;
+  color: #000;
+}
+
+/* =============================
+   HEADER
+============================= */
+header {
+  background: linear-gradient(135deg, #4a63e7, #8f94fb);
+  color: #ffffff;
+  padding: 18px 40px;
+  font-size: 20px;
+  font-weight: 600;
+}
+
+/* Header links */
+header a {
+  color: #ffffff;
+  text-decoration: none;
+  margin-right: 20px;
+}
+
+header a:hover {
+  opacity: 0.8;
+}
+
+/* =============================
+   PAGE TITLE
+============================= */
+.page-title {
+  text-align: center;
+  font-size: 32px;
+  color: #4a63e7;
+  margin: 40px 0 20px 0;
+}
+
+/* =============================
+   GUIDE CARDS
+============================= */
+.guides-container {
+  width: 85%;
+  margin: auto;
+  display: grid;
+  grid-template-columns: repeat(auto-fit, minmax(280px, 1fr));
+  gap: 25px;
+  padding-bottom: 60px;
+}
+
+.guide-card {
+  background: #ffffff;
+  padding: 25px;
+  border-radius: 15px;
+  box-shadow: 0 8px 25px rgba(0, 0, 0, 0.08);
+  transition: transform 0.3s ease;
+  cursor: pointer;
+}
+
+.guide-card:hover {
+  transform: translateY(-8px);
+}
+
+/* Card Heading */
+.guide-card h3 {
+  color: #4a63e7;
+  margin-bottom: 12px;
+}
+
+/* Card Text */
+.guide-card p {
+  color: #000000;
+  font-size: 14px;
+  line-height: 1.6;
+}
+
+/* =============================
+   DOWNLOAD BUTTON
+============================= */
+.download-btn {
+  display: inline-block;
+  margin-top: 15px;
+  padding: 8px 16px;
+  background: linear-gradient(135deg, #4a63e7, #8f94fb);
+  color: #ffffff;
+  border-radius: 8px;
+  text-decoration: none;
+  font-size: 13px;
+}
+
+.download-btn:hover {
+  opacity: 0.85;
+}
+
+/* =============================
+   FOOTER
+============================= */
+footer {
+  background: linear-gradient(135deg, #4a63e7, #8f94fb);
+  color: #ffffff;
+  text-align: center;
+  padding: 20px;
+  margin-top: 40px;
+}

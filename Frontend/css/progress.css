@@ -1,0 +1,115 @@
+/* RESET */
+
+*{
+margin:0;
+padding:0;
+box-sizing:border-box;
+font-family: Arial, Helvetica, sans-serif;
+}
+
+body{
+background:#f4f6fb;
+color:#000;
+}
+
+
+/* HEADER */
+
+header{
+background:linear-gradient(135deg, #4a63e7, #8f94fb);
+color:white;
+padding:15px 40px;
+
+display:flex;
+justify-content:space-between;
+align-items:center;
+}
+
+header h1{
+font-size:22px;
+}
+
+nav a{
+
+color:white;
+margin-left:20px;
+text-decoration:none;
+font-weight:bold;
+
+}
+
+nav a:hover{
+text-decoration:underline;
+}
+
+
+/* MAIN */
+
+main{
+padding:40px;
+text-align:center;
+}
+
+h2{
+margin-bottom:30px;
+color:#4a63e7;
+}
+
+
+/* STATS CARDS */
+
+.stats{
+display:flex;
+justify-content:center;
+gap:30px;
+margin-bottom:40px;
+}
+
+.card{
+
+background:white;
+padding:20px 30px;
+
+border-radius:8px;
+
+box-shadow:0 2px 10px rgba(0,0,0,0.1);
+
+width:180px;
+
+}
+
+.card h3{
+font-size:16px;
+margin-bottom:10px;
+}
+
+.card p{
+font-size:22px;
+font-weight:bold;
+color:#4a63e7;
+}
+
+
+/* CHART */
+
+.chart-container{
+width:80%;
+max-width:700px;
+margin:auto;
+}
+
+
+/* FOOTER */
+
+footer{
+
+margin-top:50px;
+
+background:linear-gradient(135deg, #4a63e7, #8f94fb);
+color:white;
+
+text-align:center;
+
+padding:15px;
+
+}

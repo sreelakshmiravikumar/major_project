@@ -1,0 +1,87 @@
+body {
+  margin: 0;
+  font-family: 'Poppins', sans-serif;
+  background: #f4f6fb;
+}
+
+/* Header */
+.resource-header {
+  text-align: center;
+  padding: 60px 20px;
+  color: white;
+  background: linear-gradient(135deg, #4a63e7, #8f94fb);
+  animation: fadeIn 1.2s ease-in;
+}
+
+.resource-header h1 {
+  margin-bottom: 10px;
+  font-size: 32px;
+}
+
+/* Container */
+.resource-container {
+  display: grid;
+  grid-template-columns: repeat(auto-fit, minmax(280px, 1fr));
+  gap: 25px;
+  padding: 50px;
+}
+
+/* Cards */
+.resource-card {
+  background: white;
+  padding: 25px;
+  border-radius: 15px;
+  box-shadow: 0 8px 25px rgba(0,0,0,0.08);
+  transition: 0.3s;
+}
+
+.resource-card:hover {
+  transform: translateY(-8px);
+  box-shadow: 0 15px 35px rgba(0,0,0,0.15);
+}
+
+.resource-card h2 {
+  margin-bottom: 15px;
+  color: #4a63e7;
+}
+
+.resource-card ul {
+  list-style: none;
+  padding: 0;
+}
+
+.resource-card li {
+  margin: 10px 0;
+  color: #555;
+}
+
+.resource-card a {
+  text-decoration: none;
+  color: #4a63e7;
+  font-weight: 500;
+}
+
+.resource-card a:hover {
+  text-decoration: underline;
+}
+.card-link {
+  text-decoration: none;
+  display: block;
+}
+/* Footer */
+footer {
+  text-align: center;
+  padding: 20px;
+}
+
+footer a {
+  text-decoration: none;
+  color: #4a63e7;
+  font-weight: 600;
+}
+
+/* Animation */
+@keyframes fadeIn {
+  from { opacity: 0; }
+  to { opacity: 1; }
+}

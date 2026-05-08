@@ -1,0 +1,170 @@
+/* codewars-style.css - Code-challenge inspired dark theme */
+
+/* Reset + base */
+* { box-sizing: border-box; margin: 0; padding: 0; }
+html,body,#root { height: 100%; }
+body{
+  font-family: 'Inter', system-ui, -apple-system, "Segoe UI", Roboto, "Helvetica Neue", Arial;
+  background: linear-gradient(180deg,#0f0c16 0%, #16121f 100%);
+  color: #e6e6ef;
+  -webkit-font-smoothing:antialiased;
+  -moz-osx-font-smoothing:grayscale;
+  line-height: 1.45;
+  padding: 24px;
+}
+
+/* Header */
+.cw-header{
+  display:flex;
+  gap:16px;
+  align-items:center;
+  justify-content:space-between;
+  padding:14px 20px;
+  border-radius:12px;
+  background: linear-gradient(90deg, rgba(255,255,255,0.02), rgba(255,255,255,0.01));
+  box-shadow: 0 6px 18px rgba(4,4,12,0.6);
+  margin-bottom:22px;
+}
+.cw-logo{
+  font-weight:700;
+  letter-spacing:1px;
+  color:#ffd79b;
+  font-size:1.1rem;
+}
+.cw-nav{ display:flex; gap:12px; align-items:center; }
+.cw-nav a{
+  color: #bdb8d9;
+  text-decoration:none;
+  padding:8px 10px;
+  border-radius:8px;
+  font-weight:600;
+  font-size:0.95rem;
+}
+.cw-nav a.active, .cw-nav a:hover{
+  color:#0a0a0a;
+  background: linear-gradient(180deg,#ffd57a,#ff9e57); /* warm accent */
+  transform: translateY(-1px);
+}
+
+/* Buttons */
+.btn{
+  font-weight:600;
+  border-radius:10px;
+  padding:8px 12px;
+  cursor:pointer;
+  border: none;
+  display:inline-flex;
+  align-items:center;
+  gap:8px;
+}
+.btn-primary{
+  background: linear-gradient(180deg,#7b4dff,#a54dff);
+  color:white;
+  box-shadow: 0 6px 14px rgba(86,44,156,0.25), inset 0 -2px 0 rgba(0,0,0,0.08);
+}
+.btn-secondary{
+  background: transparent;
+  color:#cfcbe4;
+  border: 1px solid rgba(255,255,255,0.04);
+}
+.btn-outline{
+  background: transparent;
+  color: #ffd7a3;
+  border: 1px dashed rgba(255,215,160,0.08);
+  padding:6px 10px;
+  border-radius:8px;
+}
+
+/* Layout */
+.cw-main{
+  display:flex;
+  gap:20px;
+}
+/* Sidebar */
+.cw-sidebar{
+  width:220px;
+  background: rgba(255,255,255,0.02);
+  padding:16px;
+  border-radius:12px;
+  color:#cfcbe4;
+  font-size:0.95rem;
+  box-shadow: 0 8px 20px rgba(0,0,0,0.6);
+}
+.cw-sidebar h3{ margin-bottom:10px; color:#fff; }
+
+/* Feed */
+.cw-feed{
+  flex:1;
+  display:grid;
+  grid-template-columns: repeat(auto-fill, minmax(320px, 1fr));
+  gap:18px;
+}
+
+/* Kata card */
+.kata-card{
+  background: linear-gradient(180deg, rgba(255,255,255,0.02), rgba(0,0,0,0.06));
+  padding:16px;
+  border-radius:12px;
+  border: 1px solid rgba(255,255,255,0.03);
+  box-shadow: 0 10px 30px rgba(6,4,12,0.6);
+}
+.kata-meta{
+  font-size:0.85rem;
+  color:#b9b3d8;
+  margin-bottom:6px;
+}
+.kata-title{
+  font-size:1.05rem;
+  margin-bottom:8px;
+  color:#fff;
+}
+.kata-desc{
+  color:#d7d3ea;
+  font-size:0.95rem;
+  margin-bottom:12px;
+}
+.kata-footer{
+  display:flex;
+  align-items:center;
+  justify-content:space-between;
+}
+
+/* Badges */
+.badge{
+  padding:6px 10px;
+  border-radius:999px;
+  font-weight:700;
+  font-size:0.85rem;
+}
+.badge-orange{
+  background: linear-gradient(180deg,#ffb66b,#ff8c3a);
+  color:#22110b;
+  box-shadow: 0 6px 12px rgba(255,138,48,0.12);
+}
+
+/* Code block */
+.code-sample{
+  grid-column: 1 / -1;
+  margin-top: -6px;
+  padding:14px;
+  border-radius:10px;
+  background: linear-gradient(180deg,#0b0a10,#14101a);
+  border: 1px solid rgba(255,255,255,0.03);
+  box-shadow: 0 12px 30px rgba(3,2,6,0.7);
+  overflow:auto;
+  font-family: 'Fira Code', monospace;
+  font-size:0.92rem;
+  color:#cdd6f1;
+  line-height:1.5;
+}
+
+/* small utilities */
+a { color: #c9bff5; text-decoration: none; }
+.kata-card:hover{ transform: translateY(-6px); transition: transform .2s ease; }
+
+/* Responsive */
+@media (max-width:900px){
+  .cw-main{ flex-direction:column; }
+  .cw-sidebar{ width:100%; order:2; }
+  .cw-feed{ order:1; grid-template-columns: 1fr; }
+}

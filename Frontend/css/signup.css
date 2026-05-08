@@ -1,0 +1,216 @@
+
+    /* Reset */
+    * {
+      margin: 0;
+      padding: 0;
+      box-sizing: border-box;
+      font-family: Times, Times New Roman, serif;
+    }
+
+    body {
+      line-height: 1.6;
+      background: #f4f4f9;
+      color: #333;
+      transition: background 0.3s ease, color 0.3s ease;
+
+    }
+    body.dark-mode {
+      background: #121212;
+      color: #f4f4f9;
+    }
+    /* Navbar */
+    header {
+      background: linear-gradient(135deg, #4a63e7, #8f94fb);;
+      color: #fff;
+      padding: 10px 40px ;
+      display: flex;
+      justify-content: space-between;
+      align-items: center;
+      box-shadow: 0 2px 5px rgba(0,0,0,0.1);
+    }
+    body.dark-mode header {
+      background: #1c1c1c;
+    }
+
+   
+    
+  /* Logo + slogan*/
+   .logo-area {
+  display: flex;
+  flex-direction: row; /* Change column → row */
+  align-items: center; /* Align logo and slogan vertically */
+}
+
+.logo-area img {
+  height: 70px; /* Adjust as needed */
+  margin-bottom: 0; /* Remove bottom margin */
+  margin-right: 10px; /* Add spacing between logo and slogan */
+}
+
+.slogan {
+  font-size: 1.2rem;
+  color: #fff;
+  margin: 0;
+}
+
+
+   /* Navigation */
+    nav ul {
+      display: flex;
+      list-style: none;
+      margin: 0;
+      padding: 0;
+    }
+
+    nav ul li {
+      margin-left: 20px;
+    }
+
+    nav ul li a {
+      text-decoration: none;
+      color: #fff;
+      font-weight: 500;
+      transition: color 0.3s;
+    }
+
+    nav ul li a:hover {
+      color: #bbb;
+    }
+    button {
+        padding: 10px 20px;
+        font-size: 1rem;
+        border: none;
+        border-radius: 8px;
+        cursor: pointer;
+        transition: background 0.3s ease, color 0.3s ease;
+        font-weight: bold;
+    }
+
+     #theme-toggle {
+        background: #555;
+        color: white;
+        margin-left: 20px;
+   }
+
+     #theme-toggle:hover {
+      background: #777;
+   }
+    /* Buttons */
+    .auth-buttons {
+      margin-left: 20px;
+    }
+
+    .auth-buttons a {
+      text-decoration: none;
+      padding: 6px 14px;
+      border-radius: 5px;
+      font-size: 0.9rem;
+      margin-left: 8px;
+      transition: background 0.3s, color 0.3s;
+    }
+
+    .login {
+      color: #fff;
+      font-weight: 1px solid #bbb;
+    }
+
+    .login:hover {
+      color:linear-gradient(135deg, #4a63e7, #8f94fb);;
+      background:#fff;
+    }
+
+    .signup {
+      background: linear-gradient(135deg, #4a63e7, #8f94fb);;
+      color: #fff;
+      font-weight: bold;
+    }
+
+    .signup:hover {
+      background: linear-gradient(135deg, #4a63e7, #8f94fb);;
+    }
+    .bg-container {
+      background-image:url("fronend/images/bg.jpg");
+      background-size: cover;
+      background-position: center;
+      height: 100vh;
+      width: 100vw;
+  
+      position: relative;
+
+    }
+
+/* Form container style */
+.form-container {
+  background: linear-gradient(135deg, #4a63e7, #8f94fb);; /* matching dark header style */
+  padding: 30px;
+  border-radius: 10px;
+  box-shadow: 0px 4px 10px rgba(0, 0, 0, 0.2);
+  width: 350px;
+  margin: auto;
+  color: white;
+  position: absolute;
+  top: 50%;
+  left: 50%;
+  transform: translate(-50%,-50%);
+}
+
+input[type="text"],
+input[type="email"],
+input[type="password"] {
+  width: 100%;
+  padding: 10px;
+  margin: 8px 0;
+  border: none;
+  border-radius: 5px;
+}
+
+button {
+  width: 100%;
+  padding: 10px;
+  background: #fff;
+  color: linear-gradient(135deg, #4a63e7, #8f94fb);;
+  border: none;
+  border-radius: 5px;
+  cursor: pointer;
+  font-weight: bold;
+}
+
+button:hover {
+  background: #777;
+}
+
+p {
+  text-align: center;
+  margin-top: 15px;
+}
+
+p a {
+  color: #fff;
+  text-decoration: none;
+}
+
+p a:hover {
+  text-decoration: underline;
+}
+.logo {
+  width: 50px; /* adjust size */
+  transition: transform 0.3s ease; /* smooth animation */
+}
+
+.logo:hover {
+  transform: rotate(15deg) scale(1.2) translateY(-5px); /* rotate, grow & move */
+}
+
+
+    /* Footer */
+    footer {
+      text-align: center;
+      padding: 1rem;
+      background: #333;
+      color: #fff;
+      margin-top: 2rem;
+    }
+  .button-group {
+  display: flex;
+  gap: 15px; /* space between buttons */
+}
